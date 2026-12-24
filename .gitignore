@@ -1,0 +1,7 @@
+__pycache__/
+*.db*
+chat.jsonl
+.env*
+.venv/
+/apple-planner
+.ruff_cache/

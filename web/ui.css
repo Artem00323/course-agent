@@ -1,0 +1,53 @@
+*{box-sizing:border-box}
+:root{--ink:#272723;--muted:#706f68;--line:#e4e3db;--accent:#ed5925;--paper:#faf9f5}
+body{margin:0;color:var(--ink);background:var(--paper);font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+button,textarea{font:inherit;color:inherit}
+button,.brand,header,.panel,form{display:flex;align-items:center;gap:9px}
+button{cursor:pointer;background:white;border:1px solid var(--line);border-radius:12px;padding:10px 14px;font-weight:500;transition:.15s}
+button:hover{background:#f4efe6;border-color:#cfcac0}
+button:disabled{opacity:.5;cursor:default}
+svg:not(.sun){width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+header{height:76px;padding:0 3vw;border-bottom:1px solid var(--line);font-size:14px}
+.brand{font-size:23px;font-weight:700;letter-spacing:-.9px}
+svg.logo{width:32px;height:32px;color:var(--accent);stroke-width:3.5}
+#model{margin-right:auto;margin-left:12px;color:var(--muted);font-size:13px}
+#model:before{content:"";display:inline-block;width:7px;height:7px;background:#529569;border-radius:50%;margin-right:7px}
+#toggle[aria-expanded=true]{background:var(--ink);color:white}
+main{display:flex;height:calc(100dvh - 76px)}
+section{flex:1;min-width:0;display:flex;flex-direction:column}
+#scroll{overflow:auto;flex:1;display:flex;flex-direction:column;padding:0 20px}
+#welcome,#chat,footer{width:min(760px,100%);margin:0 auto}
+#welcome{text-align:center;margin:auto;padding:32px 0}
+.sun{width:96px;transform:rotate(-9deg)}
+h1{font-size:clamp(34px,4vw,48px);letter-spacing:-2px;line-height:1.16;margin:18px 0 10px}
+p{margin:0;color:var(--muted);font-size:17px}
+#starters{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:38px}
+#starters button{align-items:flex-start;flex-direction:column;padding:19px;gap:3px;font-size:16px;font-weight:600;letter-spacing:-.3px;border-radius:18px;text-align:left}
+#starters button:hover{transform:translateY(-3px);background:white;border-color:#f69d74}
+#starters svg{width:23px;height:23px;margin-bottom:15px;color:var(--accent)}
+small{font-size:13px;color:var(--muted);font-weight:400;letter-spacing:0}
+footer{padding:18px 0 20px;text-align:center;width:min(760px,calc(100% - 32px))}
+form{background:white;border:1px solid #dcdad2;border-radius:24px;padding:13px 15px 13px 21px;box-shadow:0 5px 20px #3129160a;margin-bottom:12px}
+form:focus-within{border-color:#e1a181}
+textarea{background:none;resize:none;flex:1;outline:none;border:none;min-width:0;font-size:16px}
+#send,.yes{background:var(--accent);color:white;border:none}
+#send{border-radius:50%;padding:12px}
+#send:disabled{opacity:1;background:#e8e7e1;color:#888780}
+footer small{font-size:12px}
+#chat:not(:empty){padding:28px 0}
+.msg{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.65;font-size:16px;margin:12px 0 28px}
+.me{margin-left:auto;background:#edece6;border-radius:20px 20px 4px 20px;padding:11px 18px;width:fit-content;max-width:85%}
+.bot:before{content:"✳  Курсор";display:block;font-weight:650;font-size:14px;color:#c64b1e;margin-bottom:8px}
+.actions,.order{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:12px;font-size:14px}
+.order{background:white;border-radius:15px;border:1px solid var(--line);padding:16px;justify-content:space-between}
+.order b{display:block;font-size:16px}
+.order button{padding:7px 10px}
+aside{background:white;border-left:1px solid var(--line);width:340px;padding:20px;overflow:auto}
+.panel{justify-content:space-between;font-size:18px}
+#close{border:none;font-size:24px;padding:0 8px}
+#steps{color:var(--muted);font-size:14px;margin-top:22px}
+article{border-top:1px solid var(--line);padding:16px 0}
+article b{color:var(--ink)}
+code{display:block;color:#b34821;font-size:13px;margin:12px 0 3px}
+@media(max-width:900px){aside{position:fixed;inset:76px 0 0 auto;width:min(100%,360px);box-shadow:-12px 0 32px #0001}#starters button{padding:13px}}
+@media(max-width:660px){header{height:62px;padding:0 12px;gap:6px}header button{padding:9px;font-size:12px;gap:4px}.brand{margin-right:auto;font-size:18px;gap:4px}svg.logo{width:24px}#model{display:none}main{height:calc(100dvh - 62px)}aside{top:62px}#starters{grid-template-columns:1fr;margin-top:20px;gap:8px}#starters button{display:grid;grid-template-columns:35px 1fr;gap:0}#starters svg{grid-row:span 2;margin:auto 0}.sun{width:65px}h1{margin-top:7px}p{font-size:15px}footer{padding:9px 0}footer small{font-size:10px}#welcome{padding:16px 0}}
