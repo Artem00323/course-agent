@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="422" viewBox="0 0 1120 422" font-family="Arial, sans-serif">
+<title>Курсор • Контекст системы</title>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#79776f"/></marker></defs>
+<rect width="1120" height="422" rx="20" fill="#faf9f5"/>
+<rect x="34" y="26" width="62" height="34" rx="10" fill="#252522"/>
+<text x="65" y="49" text-anchor="middle" font-size="16" fill="white" font-weight="700">C4 / 1</text>
+<text x="112" y="51" text-anchor="start" font-size="24" fill="#262521" font-weight="700">Контекст системы</text>
+<text x="1080" y="49" text-anchor="end" font-size="16" fill="#c44919" font-weight="700">КУРСОР</text>
+<rect x="35" y="186" width="250" height="106" rx="15" fill="#292925" stroke="#292925" stroke-width="1.5"/>
+<text x="160" y="212" text-anchor="middle" font-size="14" fill="#e1dfd7" font-weight="700">ЧЕЛОВЕК</text>
+<text x="160" y="244" text-anchor="middle" font-size="21" fill="#fff" font-weight="700">Покупатель</text>
+<text x="160" y="271" text-anchor="middle" font-size="16" fill="#e1dfd7" font-weight="400">Задаёт вопрос в чате</text>
+<rect x="417" y="186" width="262" height="106" rx="15" fill="#fff0e7" stroke="#f7a782" stroke-width="1.5"/>
+<text x="548" y="212" text-anchor="middle" font-size="14" fill="#843f22" font-weight="700">СИСТЕМА</text>
+<text x="548" y="244" text-anchor="middle" font-size="21" fill="#8a300b" font-weight="700">Курсор</text>
+<text x="548" y="271" text-anchor="middle" font-size="16" fill="#843f22" font-weight="400">Поддержка онлайн-курсов</text>
+<rect x="789" y="100" width="298" height="106" rx="15" fill="#eeefeb" stroke="#cecec8" stroke-width="1.5"/>
+<text x="938" y="126" text-anchor="middle" font-size="14" fill="#50534c" font-weight="700">ВНЕШНЯЯ СИСТЕМА</text>
+<text x="938" y="158" text-anchor="middle" font-size="21" fill="#32332f" font-weight="700">Модель на Mac</text>
+<text x="938" y="185" text-anchor="middle" font-size="16" fill="#50534c" font-weight="400">Apple Foundation Models</text>
+<rect x="789" y="272" width="298" height="106" rx="15" fill="#eeefeb" stroke="#cecec8" stroke-width="1.5"/>
+<text x="938" y="298" text-anchor="middle" font-size="14" fill="#50534c" font-weight="700">ВНЕШНЯЯ СИСТЕМА</text>
+<text x="938" y="330" text-anchor="middle" font-size="21" fill="#32332f" font-weight="700">Сервер модели</text>
+<text x="938" y="357" text-anchor="middle" font-size="16" fill="#50534c" font-weight="400">Chat Completions API</text>
+<path d="M285 239H414" stroke="#79776f" stroke-width="1.8" fill="none" marker-end="url(#arrow)"/>
+<text x="351" y="225" text-anchor="middle" font-size="15" fill="#504e48" font-weight="500">Запрос</text>
+<path d="M548 186V153H786" stroke="#79776f" stroke-width="1.8" fill="none" marker-end="url(#arrow)"/>
+<text x="676" y="140" text-anchor="middle" font-size="15" fill="#504e48" font-weight="500">Режим apple</text>
+<path d="M548 292V325H786" stroke="#79776f" stroke-width="1.8" fill="none" marker-end="url(#arrow)"/>
+<text x="676" y="349" text-anchor="middle" font-size="15" fill="#504e48" font-weight="500">Режим api</text>
+</svg>

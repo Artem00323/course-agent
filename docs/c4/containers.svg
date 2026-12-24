@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="661" viewBox="0 0 1120 661" font-family="Arial, sans-serif">
+<title>Курсор • Контейнеры веб-приложения</title>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#79776f"/></marker></defs>
+<rect width="1120" height="661" rx="20" fill="#faf9f5"/>
+<rect x="34" y="26" width="62" height="34" rx="10" fill="#252522"/>
+<text x="65" y="49" text-anchor="middle" font-size="16" fill="white" font-weight="700">C4 / 2</text>
+<text x="112" y="51" text-anchor="start" font-size="24" fill="#262521" font-weight="700">Контейнеры веб-приложения</text>
+<text x="1080" y="49" text-anchor="end" font-size="16" fill="#c44919" font-weight="700">КУРСОР</text>
+<rect x="24" y="83" width="760" height="553" rx="18" stroke="#bdbab1" stroke-width="1.5" stroke-dasharray="6 5" fill="#f3f2ed"/>
+<text x="41" y="110" text-anchor="start" font-size="14" fill="#635f57" font-weight="700">КУРСОР  /  ЛОКАЛЬНЫЙ ЗАПУСК</text>
+<rect x="50" y="136" width="292" height="106" rx="15" fill="#ffffff" stroke="#d8d6ce" stroke-width="1.5"/>
+<text x="196" y="162" text-anchor="middle" font-size="14" fill="#595851" font-weight="700">БРАУЗЕР · JAVASCRIPT</text>
+<text x="196" y="194" text-anchor="middle" font-size="21" fill="#242420" font-weight="700">Веб-чат</text>
+<text x="196" y="221" text-anchor="middle" font-size="16" fill="#595851" font-weight="400">Карточки и подтверждение</text>
+<rect x="50" y="325" width="292" height="106" rx="15" fill="#fff0e7" stroke="#f7a782" stroke-width="1.5"/>
+<text x="196" y="351" text-anchor="middle" font-size="14" fill="#843f22" font-weight="700">PYTHON · HTTP</text>
+<text x="196" y="383" text-anchor="middle" font-size="21" fill="#8a300b" font-weight="700">Сервер и агент</text>
+<text x="196" y="410" text-anchor="middle" font-size="16" fill="#843f22" font-weight="400">Сессии, правила и действия</text>
+<rect x="50" y="508" width="292" height="106" rx="15" fill="#292925" stroke="#292925" stroke-width="1.5"/>
+<text x="196" y="534" text-anchor="middle" font-size="14" fill="#e1dfd7" font-weight="700">БАЗА В ПАМЯТИ</text>
+<text x="196" y="566" text-anchor="middle" font-size="21" fill="#fff" font-weight="700">SQLite</text>
+<text x="196" y="593" text-anchor="middle" font-size="16" fill="#e1dfd7" font-weight="400">Своя копия на каждый чат</text>
+<rect x="437" y="136" width="310" height="106" rx="15" fill="#ffffff" stroke="#d8d6ce" stroke-width="1.5"/>
+<text x="592" y="162" text-anchor="middle" font-size="14" fill="#595851" font-weight="700">ПРОЦЕСС · SWIFT</text>
+<text x="592" y="194" text-anchor="middle" font-size="21" fill="#242420" font-weight="700">Адаптер Apple</text>
+<text x="592" y="221" text-anchor="middle" font-size="16" fill="#595851" font-weight="400">Запускает сессию модели</text>
+<rect x="437" y="508" width="310" height="106" rx="15" fill="#292925" stroke="#292925" stroke-width="1.5"/>
+<text x="592" y="534" text-anchor="middle" font-size="14" fill="#e1dfd7" font-weight="700">SQL · MARKDOWN · JSONL</text>
+<text x="592" y="566" text-anchor="middle" font-size="21" fill="#fff" font-weight="700">Файлы проекта</text>
+<text x="592" y="593" text-anchor="middle" font-size="16" fill="#e1dfd7" font-weight="400">Данные, справка и трассы</text>
+<rect x="813" y="136" width="280" height="106" rx="15" fill="#eeefeb" stroke="#cecec8" stroke-width="1.5"/>
+<text x="953" y="162" text-anchor="middle" font-size="14" fill="#50534c" font-weight="700">СИСТЕМНЫЙ СЕРВИС</text>
+<text x="953" y="194" text-anchor="middle" font-size="21" fill="#32332f" font-weight="700">Модель на Mac</text>
+<text x="953" y="221" text-anchor="middle" font-size="16" fill="#50534c" font-weight="400">Apple Foundation Models</text>
+<rect x="813" y="325" width="280" height="106" rx="15" fill="#eeefeb" stroke="#cecec8" stroke-width="1.5"/>
+<text x="953" y="351" text-anchor="middle" font-size="14" fill="#50534c" font-weight="700">ВНЕШНИЙ СЕРВИС</text>
+<text x="953" y="383" text-anchor="middle" font-size="21" fill="#32332f" font-weight="700">Сервер модели</text>
+<text x="953" y="410" text-anchor="middle" font-size="16" fill="#50534c" font-weight="400">Chat Completions API</text>
+<path d="M196 242V322" stroke="#79776f" stroke-width="1.8" fill="none" marker-end="url(#arrow)"/>
+<text x="261" y="287" text-anchor="middle" font-size="15" fill="#504e48" font-weight="500">POST /chat</text>
+<path d="M196 431V505" stroke="#79776f" stroke-width="1.8" fill="none" marker-end="url(#arrow)"/>
+<text x="249" y="474" text-anchor="middle" font-size="15" fill="#504e48" font-weight="500">SQL</text>
+<path d="M342 350H592V245" stroke="#79776f" stroke-width="1.8" fill="none" marker-end="url(#arrow)"/>
+<text x="481" y="337" text-anchor="middle" font-size="15" fill="#504e48" font-weight="500">apple · JSON через stdin</text>
+<path d="M747 189H810" stroke="#79776f" stroke-width="1.8" fill="none" marker-end="url(#arrow)"/>
+<text x="779" y="176" text-anchor="middle" font-size="15" fill="#504e48" font-weight="500">SDK</text>
+<path d="M342 380H810" stroke="#79776f" stroke-width="1.8" fill="none" marker-end="url(#arrow)"/>
+<text x="578" y="403" text-anchor="middle" font-size="15" fill="#504e48" font-weight="500">api · HTTP · вопрос после фильтрации</text>
+<path d="M304 431V467H592V505" stroke="#79776f" stroke-width="1.8" fill="none" marker-end="url(#arrow)"/>
+<text x="460" y="457" text-anchor="middle" font-size="15" fill="#504e48" font-weight="500">Чтение и лог</text>
+</svg>
