@@ -48,4 +48,10 @@
 <text x="578" y="403" text-anchor="middle" font-size="15" fill="#504e48" font-weight="500">api · HTTP · вопрос после фильтрации</text>
 <path d="M304 431V467H592V505" stroke="#79776f" stroke-width="1.8" fill="none" marker-end="url(#arrow)"/>
 <text x="460" y="457" text-anchor="middle" font-size="15" fill="#504e48" font-weight="500">Чтение и лог</text>
+<rect x="813" y="508" width="280" height="106" rx="15" fill="#eeefeb" stroke="#cecec8" stroke-width="1.5"/>
+<text x="953" y="534" text-anchor="middle" font-size="14" fill="#50534c" font-weight="700">ЛОКАЛЬНЫЙ СЕРВИС</text>
+<text x="953" y="566" text-anchor="middle" font-size="21" fill="#32332f" font-weight="700">Kev 0.8B или 4B</text>
+<text x="953" y="593" text-anchor="middle" font-size="16" fill="#50534c" font-weight="400">System One · MLX</text>
+<path d="M342 423H771V561H810" stroke="#79776f" stroke-width="1.8" fill="none" marker-end="url(#arrow)"/>
+<text x="673" y="445" text-anchor="middle" font-size="15" fill="#504e48" font-weight="500">Kev · HTTP на 127.0.0.1</text>
 </svg>

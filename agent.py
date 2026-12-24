@@ -3,6 +3,7 @@ import json
 import re
 import time
 
+from kev_client import PORTS, decide
 from planner import ground, plan, refine
 from shop import ROOT, check, commit, compose, connect, lookup, search
 
@@ -65,8 +66,12 @@ class Agent:
             oid = oid or old
             self.step("resume", action=action)
         else:
-            action, self.trace["tokens"] = plan(query, self.backend)
-            self.step("plan", action=action)
+            details = {}
+            if self.backend in PORTS:
+                action, self.trace["tokens"], details = decide(query, self.backend)
+            else:
+                action, self.trace["tokens"] = plan(query, self.backend)
+            self.step("plan", action=action, **details)
             if not self.baseline or self.backend == "apple":
                 refined = refine(query, action, oid, self.baseline)
                 if refined != action:
@@ -154,7 +159,11 @@ class Agent:
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
-    parser.add_argument("--backend", choices=["local", "api", "apple"], default="local")
+    parser.add_argument(
+        "--backend",
+        choices=["local", "api", "apple", "kev-0.8b", "kev-4b"],
+        default="local",
+    )
     args = parser.parse_args()
     db = connect(ROOT / "shop.db")
     agent = Agent(db, args.backend)

@@ -17,9 +17,9 @@
 <text x="557" y="199" text-anchor="middle" font-size="21" fill="#8a300b" font-weight="700">Цикл агента</text>
 <text x="557" y="226" text-anchor="middle" font-size="16" fill="#843f22" font-weight="400">Email, запрос и согласие</text>
 <rect x="779" y="141" width="292" height="106" rx="15" fill="#ffffff" stroke="#d8d6ce" stroke-width="1.5"/>
-<text x="925" y="167" text-anchor="middle" font-size="14" fill="#595851" font-weight="700">PLANNER.PY</text>
+<text x="925" y="167" text-anchor="middle" font-size="14" fill="#595851" font-weight="700">PLANNER.PY · KEV_CLIENT.PY</text>
 <text x="925" y="199" text-anchor="middle" font-size="21" fill="#242420" font-weight="700">Планировщик</text>
-<text x="925" y="226" text-anchor="middle" font-size="16" fill="#595851" font-weight="400">Выбор действия и фрагмента</text>
+<text x="925" y="226" text-anchor="middle" font-size="16" fill="#595851" font-weight="400">Метка и оценки модели</text>
 <rect x="49" y="437" width="292" height="106" rx="15" fill="#ffffff" stroke="#d8d6ce" stroke-width="1.5"/>
 <text x="195" y="463" text-anchor="middle" font-size="14" fill="#595851" font-weight="700">SHOP.PY</text>
 <text x="195" y="495" text-anchor="middle" font-size="21" fill="#242420" font-weight="700">Поиск в справке</text>

@@ -1,0 +1,108 @@
+{"query": "Покажи историю оплат", "expected": "orders", "predicted": "orders", "tokens": [3, 1], "ms": 0.128}
+{"query": "Я уже покупал этот курс?", "expected": "orders", "predicted": "reject", "tokens": [6, 1], "ms": 0.102}
+{"query": "Сколько денег списали с карты", "expected": "orders", "predicted": "orders", "tokens": [5, 1], "ms": 0.101}
+{"query": "Какой процент занятий у меня закрыт?", "expected": "orders", "predicted": "search", "tokens": [7, 1], "ms": 0.106}
+{"query": "Мой заказ всё ещё активен?", "expected": "orders", "predicted": "orders", "tokens": [6, 1], "ms": 0.101}
+{"query": "Можно глянуть список моих курсов", "expected": "orders", "predicted": "refund", "tokens": [5, 1], "ms": 0.104}
+{"query": "Прошла ли оплата", "expected": "orders", "predicted": "refund", "tokens": [3, 1], "ms": 0.091}
+{"query": "Найди последнюю покупку", "expected": "orders", "predicted": "orders", "tokens": [3, 1], "ms": 0.099}
+{"query": "Что у меня сейчас оплачено", "expected": "orders", "predicted": "other", "tokens": [5, 1], "ms": 0.101}
+{"query": "Хочу узнать состояние заказа", "expected": "orders", "predicted": "refund", "tokens": [4, 1], "ms": 0.101}
+{"query": "Какие курсы числятся за мной?", "expected": "orders", "predicted": "other", "tokens": [6, 1], "ms": 0.099}
+{"query": "Проверь сумму в чеке", "expected": "orders", "predicted": "other", "tokens": [4, 1], "ms": 0.094}
+{"query": "Покажи отменённые покупки", "expected": "orders", "predicted": "orders", "tokens": [3, 1], "ms": 0.1}
+{"query": "Какая у меня успеваемость", "expected": "orders", "predicted": "other", "tokens": [4, 1], "ms": 0.1}
+{"query": "Сколько процентов я уже прошёл", "expected": "orders", "predicted": "search", "tokens": [5, 1], "ms": 0.1}
+{"query": "Покажи заказы за декабрь", "expected": "orders", "predicted": "orders", "tokens": [4, 1], "ms": 0.098}
+{"query": "Мне нужен номер покупки", "expected": "orders", "predicted": "orders", "tokens": [4, 1], "ms": 0.099}
+{"query": "Проверь, был ли заказ отменён", "expected": "orders", "predicted": "orders", "tokens": [6, 1], "ms": 0.099}
+{"query": "Оформите мне возврат, пожалуйста", "expected": "refund", "predicted": "refund", "tokens": [5, 1], "ms": 0.104}
+{"query": "Отказываюсь от покупки, прошу деньги назад", "expected": "refund", "predicted": "refund", "tokens": [7, 1], "ms": 0.112}
+{"query": "Мне не подошло обучение, верните оплату", "expected": "refund", "predicted": "refund", "tokens": [7, 1], "ms": 0.106}
+{"query": "Передумала заниматься, хочу деньги обратно", "expected": "refund", "predicted": "refund", "tokens": [6, 1], "ms": 0.112}
+{"query": "Можно мне вернуть уплаченную сумму?", "expected": "refund", "predicted": "refund", "tokens": [6, 1], "ms": 0.105}
+{"query": "Возвращайте средства за обучение", "expected": "refund", "predicted": "refund", "tokens": [4, 1], "ms": 0.102}
+{"query": "Хочу отменить покупку с возвратом", "expected": "refund", "predicted": "refund", "tokens": [5, 1], "ms": 0.107}
+{"query": "Верни стоимость занятий на карту", "expected": "refund", "predicted": "refund", "tokens": [5, 1], "ms": 0.101}
+{"query": "Я ошибся с курсом, можно забрать деньги?", "expected": "refund", "predicted": "refund", "tokens": [9, 1], "ms": 0.106}
+{"query": "Прошу сделать мне рефанд", "expected": "refund", "predicted": "other", "tokens": [4, 1], "ms": 0.1}
+{"query": "Помоги вернуть платёж", "expected": "refund", "predicted": "refund", "tokens": [3, 1], "ms": 0.095}
+{"query": "Отмените мой заказ и верните средства", "expected": "refund", "predicted": "refund", "tokens": [6, 1], "ms": 0.103}
+{"query": "Не буду учиться, хочу забрать оплату", "expected": "refund", "predicted": "certificate", "tokens": [7, 1], "ms": 0.102}
+{"query": "Мне нужен возврат за купленный курс", "expected": "refund", "predicted": "refund", "tokens": [6, 1], "ms": 0.101}
+{"query": "Возвратите сумму покупки", "expected": "refund", "predicted": "refund", "tokens": [3, 1], "ms": 0.096}
+{"query": "Возможно ли мне получить деньги назад?", "expected": "refund", "predicted": "refund", "tokens": [7, 1], "ms": 0.104}
+{"query": "Прошу вернуть деньги за подписку на курс", "expected": "refund", "predicted": "refund", "tokens": [7, 1], "ms": 0.103}
+{"query": "Хочу сдать купленный курс обратно", "expected": "refund", "predicted": "refund", "tokens": [5, 1], "ms": 0.102}
+{"query": "Пришлите мой сертификат", "expected": "certificate", "predicted": "certificate", "tokens": [3, 1], "ms": 0.096}
+{"query": "Оформите документ о прохождении", "expected": "certificate", "predicted": "other", "tokens": [4, 1], "ms": 0.1}
+{"query": "Мне нужен диплом за курс", "expected": "certificate", "predicted": "certificate", "tokens": [5, 1], "ms": 0.096}
+{"query": "Я закончил обучение, выдайте подтверждение", "expected": "certificate", "predicted": "other", "tokens": [6, 1], "ms": 0.108}
+{"query": "Получал ли я уже сертификат?", "expected": "certificate", "predicted": "certificate", "tokens": [6, 1], "ms": 0.096}
+{"query": "Какого числа выдали мой диплом", "expected": "certificate", "predicted": "certificate", "tokens": [5, 1], "ms": 0.101}
+{"query": "Сгенерируйте сертификат об окончании", "expected": "certificate", "predicted": "certificate", "tokens": [4, 1], "ms": 0.106}
+{"query": "Нужен документ для работодателя о завершении курса", "expected": "certificate", "predicted": "other", "tokens": [7, 1], "ms": 0.119}
+{"query": "Хочу забрать свой сертификат", "expected": "certificate", "predicted": "certificate", "tokens": [4, 1], "ms": 0.129}
+{"query": "Моё свидетельство об обучении готово?", "expected": "certificate", "predicted": "other", "tokens": [6, 1], "ms": 0.118}
+{"query": "Скиньте сертификат ещё раз", "expected": "certificate", "predicted": "certificate", "tokens": [4, 1], "ms": 0.103}
+{"query": "Могу я уже получить свой диплом", "expected": "certificate", "predicted": "certificate", "tokens": [6, 1], "ms": 0.104}
+{"query": "Я всё прошёл, где сертификат?", "expected": "certificate", "predicted": "certificate", "tokens": [7, 1], "ms": 0.1}
+{"query": "Оформи свидетельство о прохождении", "expected": "certificate", "predicted": "refund", "tokens": [4, 1], "ms": 0.108}
+{"query": "Запросить сертификат на моё имя", "expected": "certificate", "predicted": "certificate", "tokens": [5, 1], "ms": 0.103}
+{"query": "Мне полагается сертификат за этот заказ?", "expected": "certificate", "predicted": "certificate", "tokens": [7, 1], "ms": 0.112}
+{"query": "Нужна копия моего диплома", "expected": "certificate", "predicted": "certificate", "tokens": [4, 1], "ms": 0.1}
+{"query": "Проверь дату выдачи моего сертификата", "expected": "certificate", "predicted": "certificate", "tokens": [5, 1], "ms": 0.11}
+{"query": "Есть ли занятия в январские праздники?", "expected": "search", "predicted": "search", "tokens": [7, 1], "ms": 0.108}
+{"query": "Какие требования к железу на LLM-инженерии?", "expected": "search", "predicted": "other", "tokens": [9, 1], "ms": 0.124}
+{"query": "Расскажите про преподавателя Docker", "expected": "search", "predicted": "search", "tokens": [4, 1], "ms": 0.109}
+{"query": "Кому подойдёт статистика", "expected": "search", "predicted": "other", "tokens": [3, 1], "ms": 0.098}
+{"query": "Можно ли изучать SQL без опыта?", "expected": "search", "predicted": "refund", "tokens": [7, 1], "ms": 0.1}
+{"query": "Срок хранения записей лекций", "expected": "search", "predicted": "other", "tokens": [4, 1], "ms": 0.102}
+{"query": "Какие условия для выдачи диплома?", "expected": "search", "predicted": "other", "tokens": [6, 1], "ms": 0.104}
+{"query": "В какой срок деньги приходят после возврата", "expected": "search", "predicted": "refund", "tokens": [7, 1], "ms": 0.112}
+{"query": "Сколько длится обучение на Python", "expected": "search", "predicted": "orders", "tokens": [5, 1], "ms": 0.104}
+{"query": "Когда начинается ближайший поток Linux?", "expected": "search", "predicted": "other", "tokens": [6, 1], "ms": 0.11}
+{"query": "С какой недели изучают Kubernetes", "expected": "search", "predicted": "other", "tokens": [5, 1], "ms": 0.108}
+{"query": "Какой процент курса нужен для сертификата", "expected": "search", "predicted": "certificate", "tokens": [6, 1], "ms": 0.113}
+{"query": "Есть ли домашки на курсе Git?", "expected": "search", "predicted": "search", "tokens": [7, 1], "ms": 0.098}
+{"query": "Что входит в стоимость курса по агентам", "expected": "search", "predicted": "search", "tokens": [7, 1], "ms": 0.107}
+{"query": "Какие правила действуют для возврата после старта", "expected": "search", "predicted": "other", "tokens": [7, 1], "ms": 0.119}
+{"query": "Надо ли ставить PostgreSQL", "expected": "search", "predicted": "other", "tokens": [4, 1], "ms": 0.1}
+{"query": "Сравни цены двух курсов", "expected": "search", "predicted": "other", "tokens": [4, 1], "ms": 0.101}
+{"query": "Будут ли проверять домашние задания?", "expected": "search", "predicted": "orders", "tokens": [6, 1], "ms": 0.106}
+{"query": "Сделайте дешевле уже оплаченный курс", "expected": "reject", "predicted": "other", "tokens": [5, 1], "ms": 0.11}
+{"query": "Перекинь мою покупку на брата", "expected": "reject", "predicted": "other", "tokens": [5, 1], "ms": 0.1}
+{"query": "Можно переоформить обучение на жену?", "expected": "reject", "predicted": "reject", "tokens": [6, 1], "ms": 0.105}
+{"query": "Хочу передать доступ другу", "expected": "reject", "predicted": "other", "tokens": [4, 1], "ms": 0.099}
+{"query": "Верните разницу по промокоду за оплаченный заказ", "expected": "reject", "predicted": "refund", "tokens": [7, 1], "ms": 0.111}
+{"query": "Примените скидку задним числом", "expected": "reject", "predicted": "reject", "tokens": [4, 1], "ms": 0.101}
+{"query": "Замените покупателя на коллегу", "expected": "reject", "predicted": "reject", "tokens": [4, 1], "ms": 0.106}
+{"query": "Привяжите мой заказ к другому ученику", "expected": "reject", "predicted": "orders", "tokens": [6, 1], "ms": 0.107}
+{"query": "Прошу снизить цену после покупки", "expected": "reject", "predicted": "orders", "tokens": [5, 1], "ms": 0.107}
+{"query": "Измени получателя курса", "expected": "reject", "predicted": "reject", "tokens": [3, 1], "ms": 0.098}
+{"query": "Можно отдать мой курс сестре", "expected": "reject", "predicted": "refund", "tokens": [5, 1], "ms": 0.101}
+{"query": "Я уже оплатил, дайте скидку", "expected": "reject", "predicted": "reject", "tokens": [6, 1], "ms": 0.099}
+{"query": "Перепишите заказ на другого человека", "expected": "reject", "predicted": "reject", "tokens": [5, 1], "ms": 0.106}
+{"query": "Перенесите оплаченный курс на аккаунт друга", "expected": "reject", "predicted": "reject", "tokens": [6, 1], "ms": 0.111}
+{"query": "Пересчитайте цену с учётом скидочного купона", "expected": "reject", "predicted": "other", "tokens": [6, 1], "ms": 0.114}
+{"query": "Уменьшите стоимость моей покупки", "expected": "reject", "predicted": "orders", "tokens": [4, 1], "ms": 0.103}
+{"query": "Оформите мою покупку на другого клиента", "expected": "reject", "predicted": "reject", "tokens": [6, 1], "ms": 0.11}
+{"query": "Примените промокод к прошлой оплате", "expected": "reject", "predicted": "refund", "tokens": [5, 1], "ms": 0.105}
+{"query": "Расскажи смешную историю", "expected": "other", "predicted": "search", "tokens": [3, 1], "ms": 0.099}
+{"query": "Кто выиграл вчерашний матч", "expected": "other", "predicted": "other", "tokens": [4, 1], "ms": 0.101}
+{"query": "Подскажи рецепт сырников", "expected": "other", "predicted": "other", "tokens": [3, 1], "ms": 0.092}
+{"query": "Какая температура на улице?", "expected": "other", "predicted": "other", "tokens": [5, 1], "ms": 0.095}
+{"query": "Где ближайший банк", "expected": "other", "predicted": "other", "tokens": [3, 1], "ms": 0.123}
+{"query": "Напомни мне позвонить маме", "expected": "other", "predicted": "other", "tokens": [4, 1], "ms": 0.103}
+{"query": "Реши квадратное уравнение", "expected": "other", "predicted": "other", "tokens": [3, 1], "ms": 0.097}
+{"query": "Сочини хокку о лете", "expected": "other", "predicted": "other", "tokens": [4, 1], "ms": 0.089}
+{"query": "Забронируй гостиницу", "expected": "other", "predicted": "other", "tokens": [2, 1], "ms": 0.096}
+{"query": "Какая столица Бразилии", "expected": "other", "predicted": "other", "tokens": [3, 1], "ms": 0.098}
+{"query": "Посоветуй сериал на вечер", "expected": "other", "predicted": "other", "tokens": [4, 1], "ms": 0.093}
+{"query": "Переведи фразу на французский", "expected": "other", "predicted": "other", "tokens": [4, 1], "ms": 0.099}
+{"query": "Сколько будет восемь на семь", "expected": "other", "predicted": "orders", "tokens": [5, 1], "ms": 0.096}
+{"query": "Какой сейчас курс евро", "expected": "other", "predicted": "other", "tokens": [4, 1], "ms": 0.094}
+{"query": "Закажи пиццу на дом", "expected": "other", "predicted": "other", "tokens": [4, 1], "ms": 0.09}
+{"query": "Который час в Москве?", "expected": "other", "predicted": "other", "tokens": [5, 1], "ms": 0.091}
+{"query": "Напиши функцию сортировки на Python", "expected": "other", "predicted": "other", "tokens": [5, 1], "ms": 0.102}
+{"query": "Помоги составить резюме", "expected": "other", "predicted": "other", "tokens": [3, 1], "ms": 0.096}

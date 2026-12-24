@@ -215,7 +215,11 @@ def evaluate(backend, baseline):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
-    parser.add_argument("--backend", choices=["local", "api", "apple"], default="local")
+    parser.add_argument(
+        "--backend",
+        choices=["local", "api", "apple", "kev-0.8b", "kev-4b"],
+        default="local",
+    )
     parser.add_argument(
         "--compare", action="store_true", help="also run previous Apple version"
     )

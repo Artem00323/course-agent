@@ -5,3 +5,5 @@ chat.jsonl
 .venv/
 /apple-planner
 .ruff_cache/
+
+/.kev/
