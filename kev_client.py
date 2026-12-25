@@ -29,7 +29,7 @@ def call(backend, path, body=None):
     try:
         # Keep prompts on loopback even when the shell sets an HTTP proxy.
         client = urllib.request.build_opener(urllib.request.ProxyHandler({}))
-        with client.open(request, timeout=30 if body else 1) as response:
+        with client.open(request, timeout=240 if body else 8) as response:
             return json.load(response)
     except (OSError, ValueError) as err:
         raise Unavailable(
